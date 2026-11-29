@@ -1,0 +1,41 @@
+{
+  "evaluation": "leave-one-intensity-out",
+  "training_rows": 108,
+  "held_out_rows": 108,
+  "accuracy": 0.9814814814814815,
+  "per_class": {
+    "BRANCH": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "COMPUTE": {
+      "precision": 0.9545454545454546,
+      "recall": 1.0,
+      "f1": 0.9767441860465117
+    },
+    "MEMORY": {
+      "precision": 1.0,
+      "recall": 0.9393939393939394,
+      "f1": 0.96875
+    }
+  },
+  "confusion_matrix": {
+    "BRANCH": {
+      "BRANCH": 33,
+      "COMPUTE": 0,
+      "MEMORY": 0
+    },
+    "COMPUTE": {
+      "BRANCH": 0,
+      "COMPUTE": 42,
+      "MEMORY": 0
+    },
+    "MEMORY": {
+      "BRANCH": 0,
+      "COMPUTE": 2,
+      "MEMORY": 31
+    }
+  },
+  "limitations": "Small controlled microbenchmark dataset; accuracy is exploratory, not evidence of generalization."
+}

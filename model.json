@@ -1,0 +1,46 @@
+{
+  "features": [
+    "CPI",
+    "IPC",
+    "icache_miss_rate",
+    "dcache_miss_rate",
+    "branch_rate"
+  ],
+  "tree": {
+    "prediction": "COMPUTE",
+    "counts": {
+      "BRANCH": 33,
+      "COMPUTE": 42,
+      "MEMORY": 33
+    },
+    "feature": "dcache_miss_rate",
+    "threshold": 3.131103133410262e-05,
+    "left": {
+      "prediction": "COMPUTE",
+      "counts": {
+        "BRANCH": 33,
+        "COMPUTE": 42
+      },
+      "feature": "branch_rate",
+      "threshold": 0.35375127590176947,
+      "left": {
+        "prediction": "COMPUTE",
+        "counts": {
+          "COMPUTE": 42
+        }
+      },
+      "right": {
+        "prediction": "BRANCH",
+        "counts": {
+          "BRANCH": 33
+        }
+      }
+    },
+    "right": {
+      "prediction": "MEMORY",
+      "counts": {
+        "MEMORY": 33
+      }
+    }
+  }
+}

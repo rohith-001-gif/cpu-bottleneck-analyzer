@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="90" y="36" font-family="sans-serif" font-size="24" font-weight="600" fill="#112e3b">CPI by workload</text>
+<line x1="90" y1="365" x2="1005" y2="365" stroke="#b8c9ce" stroke-width="2"/>
+<rect x="113.8" y="232.9" width="54.0" height="132.1" rx="4" fill="#4779A4"/>
+<text x="140.8" y="223.9" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">2.02</text>
+<text x="140.8" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">compute 1000</text>
+<rect x="215.5" y="168.6" width="54.0" height="196.4" rx="4" fill="#4779A4"/>
+<text x="242.5" y="159.6" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">3.01</text>
+<text x="242.5" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">compute 3000</text>
+<rect x="317.2" y="168.8" width="54.0" height="196.2" rx="4" fill="#4779A4"/>
+<text x="344.2" y="159.8" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">3.00</text>
+<text x="344.2" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">compute 7000</text>
+<rect x="418.8" y="68.0" width="54.0" height="297.0" rx="4" fill="#167C80"/>
+<text x="445.8" y="84.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">4.55</text>
+<text x="445.8" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">memory 1000</text>
+<rect x="520.5" y="120.9" width="54.0" height="244.1" rx="4" fill="#167C80"/>
+<text x="547.5" y="111.9" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">3.74</text>
+<text x="547.5" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">memory 3000</text>
+<rect x="622.2" y="136.0" width="54.0" height="229.0" rx="4" fill="#167C80"/>
+<text x="649.2" y="127.0" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">3.51</text>
+<text x="649.2" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">memory 7000</text>
+<rect x="723.8" y="209.6" width="54.0" height="155.4" rx="4" fill="#DF9B58"/>
+<text x="750.8" y="200.6" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">2.38</text>
+<text x="750.8" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">branch 1000</text>
+<rect x="825.5" y="174.6" width="54.0" height="190.4" rx="4" fill="#DF9B58"/>
+<text x="852.5" y="165.6" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">2.91</text>
+<text x="852.5" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">branch 3000</text>
+<rect x="927.2" y="174.8" width="54.0" height="190.2" rx="4" fill="#DF9B58"/>
+<text x="954.2" y="165.8" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d3440">2.91</text>
+<text x="954.2" y="389" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#425a65">branch 7000</text>
+<rect x="305.0" y="445" width="14" height="14" rx="3" fill="#4779A4"/>
+<text x="326.0" y="457" font-family="sans-serif" font-size="13" fill="#425a65">COMPUTE</text>
+<rect x="455.0" y="445" width="14" height="14" rx="3" fill="#167C80"/>
+<text x="476.0" y="457" font-family="sans-serif" font-size="13" fill="#425a65">MEMORY</text>
+<rect x="605.0" y="445" width="14" height="14" rx="3" fill="#DF9B58"/>
+<text x="626.0" y="457" font-family="sans-serif" font-size="13" fill="#425a65">BRANCH</text>
+<text x="90" y="485" font-family="sans-serif" font-size="12" fill="#6b7f87">Latest recorded simulation for each of 9 unique workload variants</text>
+</svg>

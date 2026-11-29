@@ -1,0 +1,11 @@
+PACKAGE NOTES — gem5 CPU Bottleneck Analyzer
+
+This archive contains the project source, dashboard, workload source and built
+RISC-V binaries, dataset, trained model/evaluation files, saved gem5 run
+configurations and statistics, plots, presentation, and project report.
+
+The gem5 simulator itself is not included. To run new simulations, install or
+build gem5 with the RISC-V target and provide ../build/RISCV/gem5.opt relative
+to this project directory, plus riscv64-linux-gnu-gcc for rebuilding workloads.
+See README.md for dashboard and pipeline instructions. The included results
+allow inspection without rerunning simulations.
